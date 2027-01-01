@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#EDF1F2</color><color name="card">#FFFFFF</color><color name="field">#EDF1F2</color>
+    <color name="ink">#14202B</color><color name="muted">#566570</color><color name="press">#220B6E8F</color>
+    <color name="accent">#0B6E8F</color><color name="accent_soft">#D5E8EF</color><color name="on_accent">#FFFFFF</color>
+    <color name="thumb">#F7F9FA</color><color name="good">#1F8A4C</color><color name="warn">#B4460F</color><color name="tank">#E2E8EA</color>
+    <color name="k">#23282D</color><color name="c">#0098CC</color><color name="m">#CF1A6B</color><color name="y">#F4BE0B</color><color name="on_tank">#FFFFFF</color><color name="on_yellow">#2A2200</color>
+    <bool name="light">true</bool>
+    <color name="stage">#0B4F68</color>
+    <color name="on_stage">#FFFFFF</color>
+    <color name="on_stage2">#B4D3DE</color>
+    <color name="stage_btn">#FFFFFF</color>
+    <color name="stage_btn_text">#0B4F68</color>
+    <color name="t_m">#F9D9E5</color>
+    <color name="i_m">#A30F50</color>
+    <color name="t_k">#DCE2E6</color>
+    <color name="i_k">#23303A</color>
+    <color name="t_c">#C9E8F4</color>
+    <color name="i_c">#00617F</color>
+    <color name="t_y">#FAE7A8</color>
+    <color name="i_y">#6B4E00</color>
+    <color name="p_body">#EEF3F4</color>
+    <color name="p_shade">#C6D2D7</color>
+    <color name="p_dark">#1C2A33</color>
+    <color name="p_cable">#083A4D</color>
+    <color name="p_glass">#33454F</color>
+    <color name="p_lcd">#7FC4D8</color>
+    <color name="p_sheet">#FFFFFF</color>
+    <color name="p_sheet2">#DDE6E9</color>
+    <color name="p_line">#B9C5CB</color>
+    <color name="k_tank">#05080A</color>
+    <color name="k_dot">#05080A</color>
+    <color name="lamp_ok">#2FBF71</color>
+    <color name="lamp_warn">#FF7A2F</color>
+    <color name="scan_light">#D9F7FF</color>
+    <color name="scan_glow">#6658CFF5</color>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item><item name="android:statusBarColor">@color/bg</item><item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item><item name="android:colorAccent">@color/accent</item>
+    </style>
+    <style name="Dialog" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert"><item name="android:colorAccent">@color/accent</item><item name="android:windowBackground">@drawable/dialog</item><item name="android:textColorPrimary">@color/ink</item><item name="android:textColorAlertDialogListItem">@color/ink</item></style>
+</resources>

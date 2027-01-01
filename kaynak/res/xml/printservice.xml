@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<print-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="tr.yazicim.l3160.MainActivity"
+    android:addPrintersActivity="tr.yazicim.l3160.AddPrinterActivity"
+    android:advancedPrintOptionsActivity="tr.yazicim.l3160.AdvancedActivity"/>
